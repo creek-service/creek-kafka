@@ -94,7 +94,7 @@ subprojects {
             implementation("com.google.guava:guava:${property("guavaVersion")}") {
                 because("earlier versions have security vulnerabilities (CVE-2026-102554)")
             }
-            implementation("org.xerial.snappy:snappy-java:1.1.10.12") {
+            implementation("org.xerial.snappy:snappy-java:1.1.10.13") {
                 because("earlier versions have security vulnerabilities (CVE-2026-93451, CVE-2026-116590, CVE-2026-108106)")
             }
         }
