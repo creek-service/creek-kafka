@@ -47,7 +47,7 @@ dependencies {
     // they are explicitly required. These are needed by automatic modules above
     // (e.g. kafka-json-schema-provider needs org.json, commons-validator needs commons-beanutils,
     //  kafka-json-schema-provider → json-sKema needs kotlin.stdlib).
-    implementation("org.json:json:20260814")
+    implementation("org.json:json:20261213")
     implementation("commons-beanutils:commons-beanutils:1.11.0")
     implementation("org.jetbrains.kotlin:kotlin-stdlib:2.5.0")
     implementation("com.github.luben:zstd-jni:1.6.0-3")
